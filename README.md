@@ -1,5 +1,5 @@
 # AgentVee
-AgentVee is a lightweight cybersecurity companion that cuts through CVE noise and surfaces what actually matters for your environment. Instead of flooding SOC teams with raw vulnerability data, AgentVee filters, prioritizes, and explains the most critical threats,so you can act faster.
+AgentVee is a lightweight cybersecurity companion that cuts through CVE noise and surfaces what actually matters for your environment. Instead of flooding SOC teams with raw vulnerability data, AgentVee filters, prioritizes, and explains the most critical threats, so you can act faster.
 
 
 
@@ -10,7 +10,7 @@ AgentVee is a lightweight cybersecurity companion that cuts through CVE noise an
 **The Problem** 😐
 
 
-Security teams don’t lack data,they lack relevance.
+Security teams don't lack data,they lack relevance.
 Thousands of CVEs are published constantly.
 Most tools show everything.
  Very few tell you:
@@ -63,7 +63,7 @@ AI Summaries
 **Vision**
 
 AgentVee is not another CVE dashboard.
-It’s a step toward an autonomous security layer where AI:
+It's a step toward an autonomous security layer where AI:
 
 - Understands your environment
 - Prioritizes real threats
