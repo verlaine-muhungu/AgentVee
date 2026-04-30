@@ -2,10 +2,11 @@
 AgentVee is a lightweight cybersecurity companion that cuts through CVE noise and surfaces what actually matters for your environment. Instead of flooding SOC teams with raw vulnerability data, AgentVee filters, prioritizes, and explains the most critical threats, so you can act faster.
 
 
+<img width="1024" height="1024" alt="WhatsApp Image 2026-04-22 at 7 21 11 AM" src="https://github.com/user-attachments/assets/7d0c9b48-464c-41ae-864e-6991032a6e5d" />
 
-<img width="1024" height="1024" alt="WhatsApp Image 2026-04-22 at 7 21 11 AM" src="https://github.com/user-attachments/assets/1eccd7b9-0684-4216-bdb5-2333a5e5285f" /> 
 
 
+<br><br>
 
 **The Problem** 😐
 
